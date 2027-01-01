@@ -94,6 +94,14 @@
       line-height: 1.5;
       color: #111827;
     }
+    .q-img {
+      display: block;
+      max-width: 100%;
+      max-height: 260px;
+      margin: 10px auto 14px;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+    }
     .badge {
       display: inline-block;
       font-size: 11px;
@@ -193,8 +201,8 @@
       { id: 26, question: "Có bao nhiêu nhóm biển báo hiệu đường bộ?", options: ["Ba nhóm: Biển báo cấm, biển báo nguy hiểm và biển hiệu lệnh.", "Bốn nhóm: Biển báo cấm, biển báo nguy hiểm, biển hiệu lệnh và biển phụ.", "Năm nhóm: Biển báo cấm, biển báo nguy hiểm, biển hiệu lệnh, biển chỉ dẫn, biển phụ."], answer: 3, isCritical: false },
       { id: 27, question: "Tại nơi có vạch kẻ đường hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường, người điều khiển phương tiện tham gia giao thông phải thực hiện như thế nào?", options: ["Giảm tốc độ và nhường đường cho người đi bộ, xe lăn của người khuyết tật qua đường đảm bảo an toàn.", "Quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn cho người đi bộ, xe lăn của người khuyết tật qua đường.", "Quan sát, tăng tốc độ và điều khiển phương tiện nhanh chóng đi qua."], answer: 2, isCritical: false },
       { id: 28, question: "Người điều khiển xe mô tô phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp nào dưới đây?", options: ["Đường hẹp, đường vòng, đường quanh co, đường đèo, dốc.", "Nơi cầu, cống hẹp, đập tràn, đường ngầm, hầm chui, hầm đường bộ.", "Trời mưa, gió, sương, khói, bụi, mặt đường trơn trượt, lầy lội, có nhiều đất đá, vật liệu rơi vãi ảnh hưởng đến an toàn giao thông đường bộ.", "Cả ba ý trên."], answer: 4, isCritical: false },
-      { id: 29, question: "Khi gặp hiệu lệnh điều khiển của Cảnh sát giao thông như hình dưới đây (hai tay dang ngang) thì người tham gia giao thông đường bộ phải đi như thế nào là đúng quy tắc giao thông?", image: "cau29.png", options: [...], answer: 4, isCritical: false },
-      { id: 30, question: "Khi gặp hiệu lệnh điều khiển của Cảnh sát giao thông như hình dưới đây (giơ tay thẳng đứng) thì người tham gia giao thông đường bộ phải đi như thế nào là đúng quy tắc giao thông?", image: "cau30.png", options: [...], answer: 3, isCritical: false },
+      { id: 29, question: "Khi gặp hiệu lệnh điều khiển của Cảnh sát giao thông như hình dưới đây (hai tay dang ngang) thì người tham gia giao thông đường bộ phải đi như thế nào là đúng quy tắc giao thông?", image: "cau29.png", options: ["Người tham gia giao thông đường bộ ở các hướng phải dừng lại.", "Người tham gia giao thông đường bộ ở các hướng được đi theo chiều gậy chỉ của Cảnh sát giao thông.", "Người tham gia giao thông đường bộ ở phía trước và phía sau người điều khiển được đi tất cả các hướng; người tham gia giao thông đường bộ ở phía bên phải và phía bên trái người điều khiển phải dừng lại.", "Người tham gia giao thông đường bộ ở phía trước và phía sau người điều khiển phải dừng lại; người tham gia giao thông đường bộ ở phía bên phải và phía bên trái người điều khiển được đi tất cả các hướng."], answer: 4, isCritical: false },
+      { id: 30, question: "Khi gặp hiệu lệnh điều khiển của Cảnh sát giao thông như hình dưới đây (giơ tay thẳng đứng) thì người tham gia giao thông đường bộ phải đi như thế nào là đúng quy tắc giao thông?", image: "cau30.png", options: ["Người tham gia giao thông đường bộ ở phía sau Cảnh sát giao thông được đi, các hướng khác phải dừng lại.", "Người tham gia giao thông đường bộ được rẽ phải theo chiều mũi tên màu xanh ở bục Cảnh sát giao thông.", "Người tham gia giao thông đường bộ ở tất cả các hướng phải dừng lại, trừ các xe đã ở trong khu vực giao nhau.", "Người tham gia giao thông đường bộ ở phía trước Cảnh sát giao thông phải dừng lại, các hướng khác được đi."], answer: 3, isCritical: false },
       { id: 31, question: "Khi hiệu lệnh của người điều khiển giao thông trái với tín hiệu đèn giao thông hoặc biển báo hiệu đường bộ thì người tham gia giao thông đường bộ phải chấp hành báo hiệu đường bộ nào dưới đây?", options: ["Theo hiệu lệnh của người điều khiển giao thông.", "Theo tín hiệu đèn giao thông.", "Theo biển báo hiệu đường bộ."], answer: 1, isCritical: false },
       { id: 32, question: "Khi ở một vị trí vừa có biển báo hiệu đặt cố định vừa có biển báo hiệu tạm thời mà hai biển có ý nghĩa khác nhau, người tham gia giao thông đường bộ phải chấp hành hiệu lệnh của biển báo hiệu nào?", options: ["Biển báo hiệu đặt cố định.", "Biển báo hiệu tạm thời.", "Theo quyết định của người tham gia giao thông nhưng phải bảo đảm an toàn."], answer: 2, isCritical: false },
       { id: 33, question: "Tại nơi đường giao nhau, khi đèn điều khiển giao thông có tín hiệu màu vàng, người điều khiển phương tiện tham gia giao thông phải chấp hành như thế nào là đúng quy tắc giao thông?", options: ["Dừng lại trước vạch dừng; trường hợp đang đi trên vạch dừng hoặc đã đi qua vạch dừng mà tín hiệu đèn màu vàng thì được đi tiếp; trường hợp tín hiệu đèn màu vàng nhấp nháy, người điều khiển phương tiện tham gia giao thông đường bộ được đi nhưng phải quan sát, giảm tốc độ hoặc dừng lại nhường đường cho người đi bộ, xe lăn của người khuyết tật qua đường hoặc các phương tiện khác.", "Tăng tốc độ nhanh chóng vượt qua nút giao.", "Quan sát, giảm tốc độ, từ từ vượt qua nút giao."], answer: 1, isCritical: false },
@@ -248,10 +256,12 @@
         title.className = 'q-title';
         title.innerHTML = `Câu ${q.id}: ${q.question}` + (q.isCritical ? ' <span class="badge badge-critical">Điểm liệt</span>' : '');
         box.appendChild(title);
+
         if (q.image) {
           const img = document.createElement('img');
           img.src = q.image;
-          img.style.cssText = 'display:block; max-width:100%; max-height:260px; margin:10px auto 14px; border-radius:8px; border:1px solid #e5e7eb;';
+          img.className = 'q-img';
+          img.alt = `Hình minh họa câu ${q.id}`;
           box.appendChild(img);
         }
 
